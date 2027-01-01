@@ -1,4 +1,4 @@
-package enums;
+package io.github.vimalyad.http.enums;
 
 public enum Method {
 

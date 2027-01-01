@@ -321,12 +321,6 @@
                     </div>
 
                     <div class="test-card">
-                        <h3><span class="badge badge-get">GET</span> PNG Image</h3>
-                        <p>Tests binary data transfer by requesting a PNG image file.</p>
-                        <button class="test-button" onclick="testDownload('/logo.png')">Download PNG</button>
-                    </div>
-
-                    <div class="test-card">
                         <h3><span class="badge badge-get">GET</span> JPEG Image</h3>
                         <p>Tests binary data transfer by requesting a JPEG image file.</p>
                         <button class="test-button" onclick="testDownload('/photo.jpg')">Download JPEG</button>
@@ -447,7 +441,7 @@
     </div>
 
     <script>
-        const baseUrl = 'http://127.0.0.1:8080';
+        const baseUrl = window.location.origin;
 
         function showResponse(content, isSuccess = true) {
             const responseArea = document.getElementById('responseArea');

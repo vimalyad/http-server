@@ -1,9 +1,9 @@
-package server;
+package io.github.vimalyad.http.server;
 
-import handlers.ClientHandler;
-import handlers.ResponseHandler;
-import helpers.Client;
-import helpers.Logger;
+import io.github.vimalyad.http.handlers.ClientHandler;
+import io.github.vimalyad.http.handlers.ResponseHandler;
+import io.github.vimalyad.http.helpers.Client;
+import io.github.vimalyad.http.helpers.Logger;
 
 import java.io.IOException;
 import java.net.InetAddress;

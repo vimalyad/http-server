@@ -1,6 +1,6 @@
-package dto;
+package io.github.vimalyad.http.dto;
 
-import enums.Method;
+import io.github.vimalyad.http.enums.Method;
 import lombok.Getter;
 import lombok.Setter;
 

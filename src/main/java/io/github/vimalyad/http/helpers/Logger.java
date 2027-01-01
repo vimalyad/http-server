@@ -1,4 +1,4 @@
-package helpers;
+package io.github.vimalyad.http.helpers;
 
 import java.io.BufferedWriter;
 import java.io.FileWriter;

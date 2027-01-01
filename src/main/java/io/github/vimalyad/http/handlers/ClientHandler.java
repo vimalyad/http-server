@@ -1,9 +1,9 @@
-package handlers;
+package io.github.vimalyad.http.handlers;
 
-import dto.HttpRequest;
-import enums.Method;
-import helpers.Client;
-import helpers.Logger;
+import io.github.vimalyad.http.dto.HttpRequest;
+import io.github.vimalyad.http.enums.Method;
+import io.github.vimalyad.http.helpers.Client;
+import io.github.vimalyad.http.helpers.Logger;
 
 import java.io.BufferedReader;
 import java.io.File;
@@ -75,7 +75,7 @@ public class ClientHandler {
                     break;
                 }
 
-                Logger.logWithThread(threadName, "Request: " + httpRequest.toString());
+                Logger.logWithThread(threadName, "Request: " + httpRequest.getMethod() + " " + httpRequest.getPath());
 
                 if (RequestHandler.hasHostHeader(httpRequest)) {
                     Logger.errorWithThread(threadName, "Missing Host header");

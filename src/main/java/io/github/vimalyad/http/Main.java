@@ -1,4 +1,6 @@
-import server.Server;
+package io.github.vimalyad.http;
+
+import io.github.vimalyad.http.server.Server;
 
 public class Main {
 

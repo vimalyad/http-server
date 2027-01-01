@@ -1,8 +1,8 @@
-package handlers;
+package io.github.vimalyad.http.handlers;
 
-import dto.HttpRequest;
-import enums.Method;
-import helpers.Logger;
+import io.github.vimalyad.http.dto.HttpRequest;
+import io.github.vimalyad.http.enums.Method;
+import io.github.vimalyad.http.helpers.Logger;
 
 import java.security.SecureRandom;
 import java.text.SimpleDateFormat;

@@ -1,4 +1,4 @@
-package handlers;
+package io.github.vimalyad.http.handlers;
 
 import java.io.IOException;
 import java.io.OutputStream;

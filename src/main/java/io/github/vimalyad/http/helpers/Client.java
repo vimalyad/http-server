@@ -1,4 +1,4 @@
-package helpers;
+package io.github.vimalyad.http.helpers;
 
 import lombok.Getter;
 import lombok.Setter;
@@ -41,4 +41,3 @@ public class Client {
         }
     }
 }
-
