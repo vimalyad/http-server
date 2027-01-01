@@ -37,6 +37,10 @@ A successful upload returns 201 and a generated path. Inspect the file under `sr
 | What was the initial design targeting? | [Design requirements](docs/requirements.md) |
 | How does this compare with a sequential server? | [Computer Networks HTTP example](https://github.com/vimalyad/computer-networks/tree/master/03-application-layer/http) |
 
+## Inspect the connection lifecycle
+
+Compare two requests on a persistent connection with two requests that open separate connections. Follow the request boundary, response length and socket cleanup in the [source](src/). For smaller TCP and HTTP examples, see [Computer Networks](https://github.com/vimalyad/computer-networks).
+
 ## Verification
 
 - `mvn clean verify` builds the JAR and runs [JUnit integration tests](src/test/java/io/github/vimalyad/http/ServerIT.java) on an ephemeral loopback port with a temporary content directory. No separately running server is required.
